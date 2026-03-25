@@ -1,0 +1,16 @@
+{
+    "mcpServers": {
+      "filesystem": {
+        "command": "npx",
+        "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/folder"]
+      },
+      "github": {
+        "command": "npx",
+        "args": ["-y", "@modelcontextprotocol/server-github"],
+        "env": {
+          "NODE_OPTIONS": "--require dotenv/config",
+          "DOTENV_CONFIG_PATH": "/home/guilherme/Documents/teste-mcp/.env"
+        }
+      }
+    }
+  }
